@@ -92,8 +92,9 @@ body {
     </a>
 
     <div class="flex items-center gap-2 text-xs sm:text-sm">
-      <a href="#gallery" class="px-3 py-1.5 rounded-lg text-zinc-300 hover:text-amber-400 transition">Work</a>
-      <a href="#documents" class="px-3 py-1.5 rounded-lg text-zinc-300 hover:text-amber-400 transition">ID</a>
+      <a href="#experience" class="px-2.5 py-1.5 rounded-lg text-zinc-300 hover:text-amber-400 transition hidden sm:inline-block">Skills</a>
+      <a href="#gallery" class="px-2.5 py-1.5 rounded-lg text-zinc-300 hover:text-amber-400 transition">Work</a>
+      <a href="#documents" class="px-2.5 py-1.5 rounded-lg text-zinc-300 hover:text-amber-400 transition">ID</a>
       <a href="#contact" class="px-3.5 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-bold transition active:scale-95">Contact</a>
     </div>
   </div>
@@ -113,7 +114,7 @@ body {
           <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl p-1 bg-gradient-to-br from-amber-400 via-amber-500 to-zinc-700 shadow-xl shadow-amber-500/15">
             <div class="w-full h-full rounded-[14px] bg-zinc-950 overflow-hidden flex items-center justify-center">
               <img src="profile.jpg" alt="Taukir Alam" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-              <div class="hidden flex-col items-center justify-center text-amber-400 p-2">
+              <div class="hidden flex-col items-center justify-center text-amber-400 p-2 w-full h-full">
                 <span class="text-3xl font-extrabold tracking-tight">TA</span>
               </div>
             </div>
@@ -189,15 +190,22 @@ body {
       </div>
 
       <div class="relative pl-6 sm:pl-8 space-y-5 before:content-[''] before:absolute before:left-[9px] sm:before:left-[11px] before:top-3 before:bottom-3 before:w-[2px] before:bg-gradient-to-b before:from-amber-500 before:via-zinc-700 before:to-zinc-800">
+        <!-- Main Role -->
         <div class="relative rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5">
           <span class="absolute -left-[25px] sm:-left-[31px] top-6 w-3.5 h-3.5 rounded-full bg-amber-500 border-2 border-zinc-950 shadow shadow-amber-500/50"></span>
           <div class="flex flex-wrap items-center justify-between gap-2">
             <h3 class="text-base sm:text-lg font-bold text-white">Site Electrician</h3>
-            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-400 border border-amber-500/30">Dubai, UAE</span>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-400 border border-amber-500/30">Dubai, UAE • Current</span>
           </div>
-          <p class="text-xs sm:text-sm text-zinc-400 mt-2 leading-relaxed">
-            DB dressing, complete wiring, 2-way switch connections, conduit & PVC piping, wire pulling, AC thermostat/BMS wiring, troubleshooting, and electrical drawing reading with full site safety.
-          </p>
+          <p class="text-xs text-zinc-400 mt-1">8–10 Hours Site Shifts • Commercial & Residential Projects</p>
+          <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-zinc-300 list-disc list-inside">
+            <li>DB (Distribution Board) dressing, MCB/RCCB termination & labeling</li>
+            <li>Complete house & site wiring and 2-way switch connections</li>
+            <li>Conduit & PVC piping installation (surface and concealed)</li>
+            <li>Wire & cable pulling according to site electrical drawings</li>
+            <li>AC thermostat / BMS terminal wiring & fault troubleshooting</li>
+            <li>Full compliance with Dubai site safety standards & PPE</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -216,7 +224,7 @@ body {
       </div>
 
       <div id="workGalleryGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-4">
-        <!-- Populated automatically via JS from uploaded GitHub files -->
+        <!-- Populated automatically via JS -->
       </div>
     </section>
 
@@ -250,7 +258,7 @@ body {
       </div>
     </section>
 
-    <!-- 5. CONTACT SECTION -->
+    <!-- 5. CONTACT & SOCIAL SECTION -->
     <section id="contact" class="space-y-5">
       <div>
         <div class="text-xs font-bold uppercase tracking-widest text-amber-400 mb-1">Get In Touch</div>
@@ -294,6 +302,27 @@ body {
             <div class="text-sm sm:text-base font-bold text-white truncate">ataukir517@gmail.com</div>
           </div>
         </a>
+
+        <!-- Social Media Links -->
+        <a href="https://www.instagram.com/taukir_alfaz" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-pink-500/50 transition">
+          <div class="w-11 h-11 rounded-xl bg-pink-500/15 text-pink-400 flex items-center justify-center shrink-0 font-bold text-sm">
+            IG
+          </div>
+          <div>
+            <div class="text-xs text-zinc-400">Instagram</div>
+            <div class="text-sm sm:text-base font-bold text-white">@taukir_alfaz</div>
+          </div>
+        </a>
+
+        <a href="https://www.youtube.com/@taukirAlfaz01" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-red-500/50 transition">
+          <div class="w-11 h-11 rounded-xl bg-red-500/15 text-red-400 flex items-center justify-center shrink-0 font-bold text-sm">
+            YT
+          </div>
+          <div>
+            <div class="text-xs text-zinc-400">YouTube</div>
+            <div class="text-sm sm:text-base font-bold text-white">taukir Alfaz01</div>
+          </div>
+        </a>
       </div>
     </section>
 
@@ -329,7 +358,7 @@ const workPhotos = [
   { src: "Wark6.jpg", title: "Site Work 6" },
   { src: "wark7.jpg", title: "Site Work 7" },
   { src: "wark8.jpg", title: "Site Work 8" },
-  { src: "Workingtool.jpg", title: "Working Tools" }
+  { src: "Warkingtool.jpg", title: "Working Tools" }
 ];
 
 function renderGallery() {
@@ -396,5 +425,4 @@ renderGallery();
 
 </body>
 </html>
-
 
